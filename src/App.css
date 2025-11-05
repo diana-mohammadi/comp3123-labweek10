@@ -1,38 +1,58 @@
-.App {
+.container {
+  width: 60%;
+  margin: 50px auto;
+  border: 2px solid green;
+  border-radius: 5px;
+  padding: 20px;
+}
+
+h2 {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.row {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+}
+
+input, select {
+  width: 100%;
+  padding: 8px;
+  margin: 6px 0;
+}
+
+button {
+  background-color: green;
   color: white;
+  border: none;
+  padding: 10px 20px;
+  display: block;
+  margin: 10px auto;
+  cursor: pointer;
+  border-radius: 4px;
 }
 
-.App-link {
-  color: #61dafb;
+.output {
+  margin-top: 20px;
+  border: 2px solid green;
+  padding: 15px;
+  font-weight: bold;
+}
+.checkbox-container {
+  margin-top: 10px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.checkbox-container label {
+  display: inline-flex;
+  align-items: center;      /* vertically centers checkbox and text */
+  gap: 8px;                 /* small space between checkbox and text */
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.checkbox-container input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: green;      /* optional: makes it match your green theme */
+  cursor: pointer;
 }
